@@ -1,3 +1,3 @@
 ## Diagrama de clases
 
-![](https://drive.google.com/drive/u/0/folders/1EjmzA-Q0RzoSov7bFalipP0s2B4M7TM4)
+![](https://drive.google.com/open?id=1EacwBvKTTOz86pAijYS3GJfRDIYEuewo)
